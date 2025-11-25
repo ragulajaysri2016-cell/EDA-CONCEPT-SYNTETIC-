@@ -1,0 +1,10 @@
+Project Summary:
+
+This project demonstrates an end-to-end exploratory data analysis workflow using a synthetic customer transactions dataset. The dataset contains numerical columns (Age, TransactionAmount) and categorical columns (ProductCategory, Region), with 1000 simulated transactions spread across 2024. The provided `analysis.py` computes descriptive statistics (mean, median, std, IQR), generates frequency and relative frequency tables for categorical variables, and produces three visualizations: a histogram of TransactionAmount, a bar chart of ProductCategory counts, and a boxplot of TransactionAmount by Region.
+
+Key insights (example):
+- Transaction amounts are right-skewed (common for spending data) — many small transactions and fewer large ones.
+- Groceries and Clothing are the most frequent product categories in the synthetic data.
+- Median transaction amounts vary by region; the boxplot highlights differences and outliers.
+
+Files included: synthetic CSV, code to recreate the data, analysis script, plots (when produced), and this report.
